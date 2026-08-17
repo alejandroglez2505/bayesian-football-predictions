@@ -1,2 +1,1 @@
-# modelopaljose
-josegei
+bayesian-football-predictions--Mundial-
